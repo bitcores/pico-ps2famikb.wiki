@@ -1,5 +1,4 @@
-# Updates
-## 2025-09-28
+# 2025-09-28
 Started the wiki as a way to centralize information about interface features and usage as well as to have a place to post updates separate from code changes.
 
 ![20250922_170429080](https://github.com/user-attachments/assets/c750e4cf-47d9-414a-999e-39c7025411bd)
